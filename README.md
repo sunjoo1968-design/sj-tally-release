@@ -1,6 +1,6 @@
-[SJ-Manager 0.2.7 이상](https://github.com/sunjoo1968-design/sj-manager/releases/latest)에서 **최초 설치**를 누르면 [공개 전체 패키지](https://github.com/sunjoo1968-design/OBS-tally/releases/tag/obs-link-tally-v1.9.1-sj1)로 OBS 브리지와 허브를 자동 설치합니다. 이 저장소의 ZIP은 이후 허브 업데이트용입니다.
+[SJ-Manager 0.2.7 이상](https://github.com/sunjoo1968-design/sj-manager/releases/latest)에서 **최초 설치**를 누르면 [공개 전체 패키지](https://github.com/sunjoo1968-design/OBS-tally/releases/tag/obs-link-tally-v1.9.1-sj1)로 OBS 브리지와 허브를 자동 설치합니다. 이 저장소의 ZIP은 이후 허브 업데이트용입니다. 최초 설치 후 버전 확인을 눌러 허브를 1.9.2로 업데이트하세요.
 
-# SJ-Tally Hub v1.9.1 · SunjooAn
+# SJ-Tally Hub v1.9.2 · SunjooAn
 
 Windows x64 · OBS 33 · 기존 SJ-Tally Hub 업데이트 전용
 
